@@ -17,3 +17,11 @@ logs
 job
 
 templates
+
+# 敏感配置文件
+**/application-local.yml
+**/application-dev.yml
+**/application-prod.yml
+**/application.yml
+!src/main/resources/application.yml
+!src/test/resources/application.yml
